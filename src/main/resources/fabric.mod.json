@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "mobpedia",
+	"version": "${version}",
+	"name": "Мобопедия (Mobpedia)",
+	"description": "Красивое меню-энциклопедия мобов в стиле Minecraft: Крестьянин, Корова и Эндермен. Открывается клавишей K, командой /mobpedia или книгой «Мобопедия».",
+	"authors": [
+		"Макар Молчанов"
+	],
+	"license": "MIT",
+	"icon": "assets/mobpedia/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.mobpedia.Mobpedia"
+		],
+		"client": [
+			"com.mobpedia.client.MobpediaClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
