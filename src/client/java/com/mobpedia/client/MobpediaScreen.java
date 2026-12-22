@@ -285,7 +285,7 @@ public class MobpediaScreen extends Screen {
         float pulse = (since >= 0f && since < 1f) ? (float) Math.sin(since * Math.PI) : 0f;
         int size = 96 + Math.round(4 * pulse);
         int ix = PORT_X + (PORT_S - size) / 2, iy = PORT_Y + (PORT_S - size) / 2;
-        g.blit(RenderPipelines.GUI_TEXTURED, m.portrait, ix, iy, 0f, 0f, size, size, 48, 48, 48, 48);
+        g.blit(RenderPipelines.GUI_TEXTURED, m.portrait, ix, iy, 0f, 0f, size, size, 192, 192, 192, 192);
         drawSparkles(g, PORT_X + 3, PORT_Y + 3, PORT_S - 6, PORT_S - 6, m, now);
 
         if (in(mx, my, PORT_X, PORT_Y, PORT_S, PORT_S)) {
